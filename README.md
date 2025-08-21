@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I specialize in managing Linux-based infrastructure (RedHat, Ubuntu) in production and test environments 🖥️🐧. My experience includes designing, deploying, and maintaining applications 🚀, as well as automating deployment processes to increase performance ⚡ and minimize errors ❌.
 <!--
 **dezerter96/dezerter96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
